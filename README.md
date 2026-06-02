@@ -1,5 +1,9 @@
 # Deep RL Autonomous Maneuvering Agents
 
+<p align="center">
+  <img src="docs/images/banner.png" alt="Deep RL Autonomous Maneuvering Agents" width="650" />
+</p>
+
 This repository implements a deep reinforcement learning (RL) training platform for autonomous maneuvering agents. It features custom-designed visual simulator sandboxes (Gymnasium environments) and integrates model-free policy optimization algorithms (Proximal Policy Optimization and Soft Actor-Critic) to train agents to drive and navigate complex continuous action spaces.
 
 ---
